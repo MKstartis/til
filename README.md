@@ -12,3 +12,4 @@ Daily study log covering SQL, Java, CS fundamentals, and Japanese IT terminology
 | 날짜 | 주제 |
 | --- | --- |
 | [2026-12-16](2026/12/2026-12-16.md) | 要件定義 · JOIN / GROUP BY |
+| [2026-12-17](2026/12/2026-12-17.md) | 単体テスト / 結合テスト · SQL 인덱스와 실행계획 |
